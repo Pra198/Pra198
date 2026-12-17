@@ -5,7 +5,7 @@
   python3 make_lesson.py check  lesson.json                  # पाठ-फ़ाइल की जाँच + बोर्ड का पूरा पाठ छापे
   python3 make_lesson.py script lesson.json                  # ElevenLabs में डालने वाला पाठ (क्रमांक-रहित, ठहराव-सहित)
   python3 make_lesson.py stills lesson.json audio.mp3 [--line-audio N=file.mp3 ...] [--allow-guess] 10 45.5
-  python3 make_lesson.py render lesson.json audio.mp3 [--line-audio N=file.mp3 ...] [--allow-guess] [--out file.mp4]
+  python3 make_lesson.py render lesson.json audio.mp3 [--line-audio N=file.mp3 ...] [--main-has-all] [--allow-guess] [--out file.mp4]
 
 रूप-रेखा (बदलें नहीं): 1280x720, 30fps; ऊपर पट्टी — बाएँ "संस्कृत दर्शन / SANSKRIT DARSHAN",
 बीच में बड़ा "रचनानुवादकौमुदी" + "अभ्यास N"; बाएँ कार्टून अध्यापक (कुर्ता-बण्डी, चश्मा, तिलक, छड़ी, पुस्तक);
@@ -168,10 +168,11 @@ def phrase_times(group, phrases):
         d = (b - a) * x / tot; out.append((t, t + d)); t += d
     return out, False
 
-def build(L, audio, line_audio, allow_guess):
+def build(L, audio, line_audio, allow_guess, main_has_all=False):
     X, xw = load_wav(audio)
     own = {int(k): v for k, v in line_audio.items()}
-    need = [l for l in L['lines'] if l['n'] not in own]
+    # main_has_all: मुख्य रिकॉर्डिंग में सब पंक्तियाँ हैं; --line-audio वाली पंक्तियों का पुराना अंश छोड़ा जाता है
+    need = [l for l in L['lines'] if main_has_all or l['n'] not in own]
     pcs = speech_pieces(xw, len(X) / SR)
     groups, guessed = group_lines(pcs, len(need), allow_guess, [sum(ak(p) for p in l['phrases']) for l in need])
     src = {}
@@ -384,13 +385,14 @@ def main():
     ap.add_argument('cmd', choices=['check', 'script', 'stills', 'render'])
     ap.add_argument('lesson'); ap.add_argument('audio', nargs='?'); ap.add_argument('times', nargs='*', type=float)
     ap.add_argument('--line-audio', action='append', default=[]); ap.add_argument('--allow-guess', action='store_true'); ap.add_argument('--out')
+    ap.add_argument('--main-has-all', action='store_true')
     a = ap.parse_args()
     if a.cmd == 'check': sys.exit(cmd_check(a.lesson))
     if a.cmd == 'script': sys.exit(cmd_script(a.lesson))
     L, errs = load_lesson(a.lesson)
     if errs: sys.exit('पाठ-फ़ाइल में त्रुटि:\n' + '\n'.join(errs))
     la = dict(x.split('=', 1) for x in a.line_audio)
-    B = build(L, a.audio, la, a.allow_guess)
+    B = build(L, a.audio, la, a.allow_guess, a.main_has_all)
     print(f'कुल अवधि {B["total"]:.1f} से.; पंक्तियाँ {len(B["plan"])}' + ('; ⚠ पंक्ति-विभाजन अनुमान से' if B['guessed'] else ''))
     if B['approx_lines']: print('⚠ इन पंक्तियों में शब्द-समय अनुपात से बाँटा (रिकॉर्डिंग में ठहराव phrase-संख्या से मेल नहीं):', B['approx_lines'])
     sc = Scene(L, B)
