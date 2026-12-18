@@ -1,5 +1,14 @@
-[भाग 5 / 8] कृपया अभी उत्तर न दें, केवल पढ़ें — अगला भाग आएगा। अन्तिम भाग के बाद समीक्षा करें।
+[भाग 5 / 9] कृपया अभी उत्तर न दें, केवल पढ़ें — अगला भाग आएगा। अन्तिम भाग के बाद समीक्षा करें।
 
+| उत्तर-वैदिक (~800 ई.पू.) — दृश्य 0, 3, 5, 6, 7, 8, 11 | बिना सिले सूती/ऊनी वस्त्र (अधोवस्त्र + उत्तरीय), मृगचर्म, कुश; सादे सोने के आभूषण केवल राजा-घराने में | मिट्टी-लकड़ी-फूस की झोंपड़ियाँ, चौकोर मिट्टी की यज्ञ-वेदी | पत्थर के मन्दिर, मूर्तियाँ, लिखित ग्रन्थ/ताड़पत्र, सिक्के, भगवा वस्त्र, सिले कुर्ते |
+| आरम्भिक ऐतिहासिक (~200 ई.पू.) — दृश्य 2, 4 | बिना सिले वस्त्र, पगड़ी सम्भव; श्रेणी-व्यापारी | लकड़ी-ईंट के घर, खपरैल; बाज़ार | आधुनिक वस्तुएँ |
+| गुप्त (~450 ई.) — मन्दसौर | रेशम-सूत के लिपटे वस्त्र | बलुआ-पत्थर का छोटा मन्दिर | — |
+| काकतीय (~1250 ई.) | धोती, अंगद, पगड़ी | ग्रेनाइट, नक्काशीदार काले पत्थर के स्तम्भ | — |
+| बुद्ध-काल (~450 ई.पू.) — दृश्य 6 (वासेट्ठ) | बिना सिले सूती वस्त्र, यज्ञोपवीत; भिक्षु का सादा गेरुआ चीवर | वन-पथ, गाँव | प्रभामण्डल, मूर्ति, स्तूप |
+| भक्ति (~1450 ई.) | सादे सूती वस्त्र | मिट्टी की कार्यशाला, करघा | किसी सन्त को पहचाने जाने योग्य रूप में दिखाना |
+| औपनिवेशिक (1901) | कुर्ता, वास्कट, पगड़ी; ब्रिटिश खाकी | गाँव का आँगन | पठनीय पाठ |
+
+**स्रोत-स्थिति:** ये वस्त्र/स्थापत्य-संकेत सामान्य पुरातात्त्विक/ग्रन्थीय ज्ञान पर हैं (B)। शतपथ 5.3.1.11 में दूत (पालागल) के लिए "लाल उष्णीष" का उल्लेख है (मूल से देखा)। विस्तृत वेश-भूषा-शोध अगले चरण में।
 
 
 ==================== भाग I — AI चित्र-prompts ====================
@@ -21,20 +30,20 @@ Extreme wide aerial shot. A small forest hermitage of three thatched mud-walled 
 Medium tracking shot. SATYAKAMA, a thin twelve-year-old Indian boy with warm wheat-brown skin, short uncombed black hair, large earnest dark eyes, wearing only a plain undyed coarse cotton waist-cloth wrapped around his hips, bare chest, bare feet. A narrow forest path ending at the bamboo gate of a hermitage, thatched huts behind. Soft dawn backlight through mist. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ~~~
 
-## S03 · दृश्य 0 · स्मृति-दृश्य: जबाला और सत्यकाम  (स्थिर चित्र)
+## S03 · दृश्य 0 · आचार्य का पहला प्रश्न — गोत्र  (वीडियो का आरम्भिक फ़्रेम)
+**Ingredients:** GAUTAMA ref
+
+~~~
+Close-up shot. GAUTAMA, the teacher, a lean Indian sage about sixty with a long grey beard, grey hair tied in a topknot, calm deep-set eyes, wearing an unstitched off-white cotton lower cloth and a plain cotton shawl over one shoulder, a thin sacred thread across his chest. A hermitage courtyard with a small square earthen fire altar and thatched huts behind. Golden early-morning sidelight. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
+~~~
+
+## S04 · दृश्य 0 · स्मृति-दृश्य: जबाला और सत्यकाम  (स्थिर चित्र)
 **Ingredients:** JABALA ref, SATYA ref
 
 ~~~
 Medium shot. JABALA, his mother, a weary but dignified Indian woman about thirty with wheat-brown skin, black hair in a simple low knot, wearing a single faded undyed cotton cloth draped around her body and over one shoulder, one thin copper bangle, no other jewellery. SATYAKAMA, a thin twelve-year-old Indian boy with warm wheat-brown skin, short uncombed black hair, large earnest dark eyes, wearing only a plain undyed coarse cotton waist-cloth wrapped around his hips, bare chest, bare feet. JABALA kneels and holds her son's face gently in both hands, speaking softly, her eyes honest and sad; SATYAKAMA listens intently. Inside a small dim mud-walled hut with a thatched roof, a clay water pot, a grass mat on an earthen floor. Warm flickering light of a small clay oil lamp, deep shadows. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ~~~
 **VN में गति:** धीमा zoom-in माँ के चेहरे पर
-
-## S04 · दृश्य 0 · आचार्य गौतम का प्रश्न  (वीडियो का आरम्भिक फ़्रेम)
-**Ingredients:** GAUTAMA ref
-
-~~~
-Close-up shot. GAUTAMA, the teacher, a lean Indian sage about sixty with a long grey beard, grey hair tied in a topknot, calm deep-set eyes, wearing an unstitched off-white cotton lower cloth and a plain cotton shawl over one shoulder, a thin sacred thread across his chest. A hermitage courtyard with a small square earthen fire altar and thatched huts behind. Golden early-morning sidelight. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
-~~~
 
 ## S05 · दृश्य 0 · सत्य का उत्तर; आचार्य का चेहरा नरम  (वीडियो का आरम्भिक फ़्रेम)
 **Ingredients:** SATYA ref, GAUTAMA ref
@@ -51,21 +60,35 @@ Medium wide shot. GAUTAMA, the teacher, a lean Indian sage about sixty with a lo
 ~~~
 **VN में गति:** धीमा pull-out; ऊपर छान्दोग्य 4.4.5 का कार्ड (VN)
 
-## S07 · दृश्य 2 · अध्ययन-अध्यापन  (वीडियो का आरम्भिक फ़्रेम)
+## S07 · दृश्य 0 · दूसरा द्वार — एकलव्य द्रोण के पास  (वीडियो का आरम्भिक फ़्रेम)
+**Ingredients:** EKA ref, DRONA ref
+
+~~~
+Wide shot. EKALAVYA, a lean sixteen-year-old forest youth with dark brown skin, long black hair tied back with a vine, wearing a short deer-hide waist-wrap, a bamboo bow and a quiver of reed arrows on his back, barefoot. DRONA, a stern Indian teacher of archery about fifty-five with a grey-streaked black beard, hair in a topknot, a muscular frame, wearing an unstitched white cotton lower cloth and a white shawl, a sacred thread across his chest. Several young princes in white garments practise archery at straw targets in the background. An open archery training ground at the edge of a sal forest, straw targets on wooden stands. Harsh bright midday light, sharp shadows. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
+~~~
+
+## S08 · दृश्य 0 · द्रोण का मुड़ जाना — द्वार बन्द  (वीडियो का आरम्भिक फ़्रेम)
+**Ingredients:** EKA ref, DRONA ref
+
+~~~
+Medium two-shot shot. EKALAVYA, a lean sixteen-year-old forest youth with dark brown skin, long black hair tied back with a vine, wearing a short deer-hide waist-wrap, a bamboo bow and a quiver of reed arrows on his back, barefoot. DRONA, a stern Indian teacher of archery about fifty-five with a grey-streaked black beard, hair in a topknot, a muscular frame, wearing an unstitched white cotton lower cloth and a white shawl, a sacred thread across his chest. The archery training ground at the edge of the forest. Harsh midday light; Drona's face half in shadow. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
+~~~
+
+## S09 · दृश्य 2 · अध्ययन-अध्यापन  (वीडियो का आरम्भिक फ़्रेम)
 **Ingredients:** SCHOLAR ref
 
 ~~~
 Medium shot. a SCHOLAR, an Indian man about thirty-five with a short black beard and calm focused eyes, wearing an unstitched off-white cotton cloth and shawl. Shade of a huge banyan tree near a village, grass mats on the ground. Dappled morning light. Epic historical feature-film look, early historic India around 200 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, warm terracotta, sandstone and muted indigo palette. No subtitles, no on-screen text. Strictly avoid: modern clothing, stitched shirts, plastic, glass windows, electric light, modern buildings, any written text or letters.
 ~~~
 
-## S08 · दृश्य 2 · रक्षक  (वीडियो का आरम्भिक फ़्रेम)
+## S10 · दृश्य 2 · रक्षक  (वीडियो का आरम्भिक फ़्रेम)
 **Ingredients:** GUARD ref
 
 ~~~
 Low-angle medium shot. a PROTECTOR, a broad-shouldered Indian man about twenty-eight with dark brown skin, a short beard, wearing a knee-length unstitched ochre cotton wrap, a leather arm-guard and a long bamboo bow. The edge of a village with thatched huts and a wooden fence. Overcast late afternoon, wind. Epic historical feature-film look, early historic India around 200 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, warm terracotta, sandstone and muted indigo palette. No subtitles, no on-screen text. Strictly avoid: modern clothing, stitched shirts, plastic, glass windows, electric light, modern buildings, any written text or letters.
 ~~~
 
-## S09 · दृश्य 2 · व्यापार  (स्थिर चित्र)
+## S11 · दृश्य 2 · व्यापार  (स्थिर चित्र)
 **Ingredients:** MERCH ref
 
 ~~~
@@ -73,99 +96,66 @@ Medium close-up shot. a MERCHANT, an Indian woman about forty with wheat-brown s
 ~~~
 **VN में गति:** धीमा tilt तराज़ू से चेहरे तक
 
-## S10 · दृश्य 2 · लोहार/शिल्पी  (वीडियो का आरम्भिक फ़्रेम)
+## S12 · दृश्य 2 · लोहार/शिल्पी  (वीडियो का आरम्भिक फ़्रेम)
 **Ingredients:** SMITH ref
 
 ~~~
 Close-up shot. a SMITH, a muscular Indian man about forty-five with very dark brown skin, a grey-flecked beard, a soot-marked forehead, wearing a short dark cotton waist-cloth and a leather apron. A small open-sided smithy with a clay furnace and leather bellows. Orange forge glow against a dark interior. Epic historical feature-film look, early historic India around 200 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, warm terracotta, sandstone and muted indigo palette. No subtitles, no on-screen text. Strictly avoid: modern clothing, stitched shirts, plastic, glass windows, electric light, modern buildings, any written text or letters.
 ~~~
 
-## S11 · दृश्य 2 · चारों एक फ़्रेम में  (स्थिर चित्र)
-**Ingredients:** चारों ref
+## S13 · दृश्य 2 · चारों एक फ़्रेम में  (स्थिर चित्र)
+**Ingredients:** चारों ref (एक बार में 3, चौथा अलग)
 
 ~~~
 Four separate medium portraits for a split-screen shot. a SCHOLAR, an Indian man about thirty-five with a short black beard and calm focused eyes, wearing an unstitched off-white cotton cloth and shawl. a PROTECTOR, a broad-shouldered Indian man about twenty-eight with dark brown skin, a short beard, wearing a knee-length unstitched ochre cotton wrap, a leather arm-guard and a long bamboo bow. a MERCHANT, an Indian woman about forty with wheat-brown skin, hair in a neat bun, wearing a draped indigo-dyed cotton cloth, simple silver earrings. a SMITH, a muscular Indian man about forty-five with very dark brown skin, a grey-flecked beard, a soot-marked forehead, wearing a short dark cotton waist-cloth and a leather apron. Each person looks directly into the camera with quiet dignity. Each against a softly blurred background of their own workplace. Matching warm side-light on all four. Epic historical feature-film look, early historic India around 200 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, warm terracotta, sandstone and muted indigo palette. No subtitles, no on-screen text. Strictly avoid: modern clothing, stitched shirts, plastic, glass windows, electric light, modern buildings, any written text or letters.
 ~~~
 **VN में गति:** VN में चार-खाने split-screen; धीमा zoom
 
-## S12 · दृश्य 3 · मौखिक वैदिक परम्परा  (स्थिर चित्र)
+## S14 · दृश्य 3 · मौखिक वैदिक परम्परा  (स्थिर चित्र)
 ~~~
 Close-up shot. An elderly Indian father with a grey beard and a twelve-year-old son sit facing each other cross-legged; the father taps a rhythm on his knee while the boy repeats a recitation with eyes closed, both wearing unstitched off-white cotton cloths. Beside a small earthen fire altar inside a thatched hut. Warm firelight on their faces, dark background. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ~~~
 **VN में गति:** धीमा push-in दोनों चेहरों के बीच
 
-## S14 · दृश्य 3 · पुरुषसूक्त का प्रतीकात्मक दृश्य (कोई देव-आकृति नहीं)  (स्थिर चित्र)
+## S16 · दृश्य 3 · पुरुषसूक्त — मुख से पैर तक का क्रम (कोई देव-आकृति नहीं)  (स्थिर चित्र)
 ~~~
-Extreme wide symbolic shot. A vast translucent human silhouette made of soft golden light lies across a dark primordial landscape; its light divides gently into four luminous streams flowing toward the four directions of the earth below. Cosmic night sky above an endless dark plain. Glowing gold against deep night-blue. Cinematic symbolic imagery, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, deep night-blue and soft gold palette. No subtitles, no on-screen text. Strictly avoid: deities, idols, religious symbols, any written text or letters.
+Extreme wide symbolic shot. A vast translucent human silhouette made of soft golden light lies across a dark primordial landscape, head to the left and feet to the right; its light divides into four luminous streams flowing down toward the earth below. Cosmic night sky above an endless dark plain. Glowing gold against deep night-blue. Cinematic symbolic imagery, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, deep night-blue and soft gold palette. No subtitles, no on-screen text. Strictly avoid: deities, idols, religious symbols, any written text or letters.
 ~~~
-**VN में गति:** बहुत धीमा pull-out; स्क्रीन पर "प्रतीकात्मक कलात्मक पुनर्निर्माण"
-
-## S16 · दृश्य 3 · युधिष्ठिर और सर्प (महाभारत 3.177) — आख्यान  (वीडियो का आरम्भिक फ़्रेम)
-~~~
-Wide shot. A young Indian prince in unstitched white garments with a thin gold band in his hair stands calmly at the edge of a dark forest pool, facing the enormous dark coils of a great python half-hidden among rocks and roots. A deep primeval forest with giant roots, a still dark pool. Shafts of green-gold light through a dense canopy. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
-~~~
+**VN में गति:** बहुत धीमा pan सिर से पैर तक (क्रम दिखे); स्क्रीन पर "प्रतीकात्मक कलात्मक पुनर्निर्माण"
 
 ## S20 · दृश्य 4 · राजसभा — प्रजा की बात  (वीडियो का आरम्भिक फ़्रेम)
 ~~~
 Wide shot. A king in unstitched white garments with a red border and a thin gold band sits on a low carved wooden seat in an open timber-pillared assembly hall, listening attentively to a poor farmer who kneels and gestures toward his empty hands; elders sit along both sides. A timber hall with a thatched roof, wooden pillars, earthen floor. Diagonal shafts of afternoon sun with floating dust. Epic historical feature-film look, early historic India around 200 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, warm terracotta, sandstone and muted indigo palette. No subtitles, no on-screen text. Strictly avoid: modern clothing, stitched shirts, plastic, glass windows, electric light, modern buildings, any written text or letters.
 ~~~
 
-## S22 · दृश्य 4 · बाज़ार और श्रेणियाँ  (वीडियो का आरम्भिक फ़्रेम)
+## S21 · दृश्य 4 · कृषि-वाणिज्य  (वीडियो का आरम्भिक फ़्रेम)
 ~~~
 Wide crane shot. A bustling early historic Indian market town: bullock carts loaded with cotton bales and grain sacks, traders under cloth awnings, potters' stalls, a weaver selling cloth. A wide earthen street lined with timber-and-brick houses with tiled and thatched roofs. Warm morning sun with dust in the air. Epic historical feature-film look, early historic India around 200 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, warm terracotta, sandstone and muted indigo palette. No subtitles, no on-screen text. Strictly avoid: modern clothing, stitched shirts, plastic, glass windows, electric light, modern buildings, any written text or letters.
 ~~~
 
-## S24 · दृश्य 4 · रथकार (अथर्ववेद 3.5.6)  (वीडियो का आरम्भिक फ़्रेम)
+## S23 · दृश्य 4 · रथकार (अथर्ववेद 3.5.6)  (वीडियो का आरम्भिक फ़्रेम)
 ~~~
 Close-up shot. A skilled Indian chariot-maker about fifty, lean and muscular with a grey beard, wearing a short undyed cotton waist-cloth, fits a curved wooden felloe onto a large spoked chariot wheel using a wooden mallet; a younger apprentice holds the wheel steady. An open workshop with wood shavings, adzes and half-built two-wheeled chariots. Warm late-afternoon light. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ~~~
 
-## S26 · दृश्य 4 · मन्दसौर रेशम-बुनकर श्रेणी  (स्थिर चित्र)
+## S25 · दृश्य 4 · मन्दसौर रेशम-बुनकर श्रेणी  (स्थिर चित्र)
 ~~~
-Wide shot. Members of a silk-weavers' guild — men and women in fine draped silk and cotton garments — stand proudly before a newly built small sandstone sun temple with a carved doorway; a stone slab with a long inscription stands beside the entrance. A town on a river bank in western Malwa. Sunrise light striking the temple front. Epic historical feature-film look, Gupta-period central India around 450 CE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, warm sandstone, indigo and madder-red palette. No subtitles, no on-screen text. Strictly avoid: modern clothing, plastic, electric light, modern buildings, any written text or letters.
+Wide shot. Members of a silk-weavers' guild — men and women in fine draped silk and cotton garments — stand proudly before a newly built small sandstone sun temple with a carved doorway; a plain stone slab stands beside the entrance. A town on a river bank in western Malwa. Sunrise light striking the temple front. Epic historical feature-film look, Gupta-period central India around 450 CE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, warm sandstone, indigo and madder-red palette. No subtitles, no on-screen text. Strictly avoid: modern clothing, plastic, electric light, modern buildings, any written text or letters.
 ~~~
-**VN में गति:** धीमा pan बुनकरों से मन्दिर तक; स्क्रीन पर "मन्दसौर अभिलेख, लगभग 436 ई."
+**VN में गति:** धीमा pan बुनकरों से मन्दिर तक; स्क्रीन पर "मन्दसौर अभिलेख, लगभग 436 ई. · कलात्मक पुनर्निर्माण"
 
-## S27 · दृश्य 4 · कौशल के हाथ  (स्थिर चित्र)
+## S26 · दृश्य 4 · कौशल के हाथ  (स्थिर चित्र)
 ~~~
 Four extreme close-ups for a grid shot. Four pairs of skilled Indian hands: a potter's hands shaping wet clay on a wheel; a weaver's hands passing a shuttle through cotton threads on a pit loom; a carpenter's hands guiding an adze over wood; an ivory carver's hands holding a fine chisel. Each in its own workshop, background blurred. Warm directional light, rich texture. Epic historical feature-film look, early historic India around 200 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, warm terracotta, sandstone and muted indigo palette. No subtitles, no on-screen text. Strictly avoid: modern clothing, stitched shirts, plastic, glass windows, electric light, modern buildings, any written text or letters.
 ~~~
 **VN में गति:** VN में 2×2 ग्रिड
 
-## S28 · दृश्य 5 · राजा रत्नी के घर की ओर  (वीडियो का आरम्भिक फ़्रेम)
-**Ingredients:** KING ref
-
-~~~
-Wide tracking shot. the KING, a Vedic chieftain-king about forty, strong build, trimmed black beard, shoulder-length black hair under a thin plain gold band, wearing unstitched white cotton garments with a deep red border, a flat gold neck ornament, barefoot. Two priests in unstitched white cloths walk behind him carrying a clay pot and a bundle of kusha grass. A late Vedic village lane with mud-walled thatched houses and cattle pens. Early morning gold, long shadows. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
-~~~
-
-## S29 · दृश्य 5 · सेनानी का घर  (स्थिर चित्र)
-**Ingredients:** KING ref
-
-~~~
-Medium shot. the KING, a Vedic chieftain-king about forty, strong build, trimmed black beard, shoulder-length black hair under a thin plain gold band, wearing unstitched white cotton garments with a deep red border, a flat gold neck ornament, barefoot. He stands at the doorway of a large thatched house; a battle-scarred army commander about fifty with a grey beard, wearing a leather corselet over an unstitched cloth, bows and receives him. The courtyard of the commander's house with a small earthen fire altar prepared. Morning light. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
-~~~
-**VN में गति:** धीमा zoom; स्क्रीन पर "सेनानी"
-
-## S30 · दृश्य 5 · ग्रामणी का घर  (स्थिर चित्र)
-**Ingredients:** KING ref
-
-~~~
-Medium shot. the KING, a Vedic chieftain-king about forty, strong build, trimmed black beard, shoulder-length black hair under a thin plain gold band, wearing unstitched white cotton garments with a deep red border, a flat gold neck ornament, barefoot. He stands before a village headman about sixty, wheat-brown skin, white moustache, simple undyed cotton cloth and shawl, who welcomes him with joined palms; cattle and granary baskets behind. The yard of a prosperous farming household. Soft morning light. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
-~~~
-**VN में गति:** धीमा pan; स्क्रीन पर "ग्रामणी — 'वैश्यो वै ग्रामणीः'"
-
-## S31 · दृश्य 5 · आहुति  (वीडियो का आरम्भिक फ़्रेम)
-~~~
-Extreme close-up shot. A priest's hand pours golden clarified butter from a wooden ladle into a small square earthen fire altar. A household courtyard. Firelight against morning shade. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
-~~~
-
-## S33 · दृश्य 6 · बन्द होता द्वार (प्रतीकात्मक, हिंसा नहीं)  (वीडियो का आरम्भिक फ़्रेम)
+## S27 · दृश्य 5 · बन्द होता द्वार (प्रतीकात्मक)  (वीडियो का आरम्भिक फ़्रेम)
 ~~~
 Medium from inside the hermitage shot. A thin boy about twelve with dark brown skin, wearing a torn short waist-cloth, stands outside a hermitage bamboo gate in the shadows, listening with longing to recitation coming from inside. A forest hermitage at dusk. Fading dusk light outside, warm firelight inside. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ~~~
 
-## S35 · दृश्य 6 · एकलव्य को लौटाना  (वीडियो का आरम्भिक फ़्रेम)
-**Ingredients:** EKA ref, DRONA ref
+## S29 · दृश्य 5 · उपनयन — दूसरा जन्म  (स्थिर चित्र)
+**Ingredients:** GAUTAMA ref
 
 ~~~

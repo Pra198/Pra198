@@ -16,6 +16,10 @@
 | B08 | आपस्तम्ब धर्मसूत्र | gretil/corpustei/sa_ApastambadharmasUtra.xml | ✅ |
 | B09 | गौतम धर्मसूत्र | gretil/corpustei/sa_gautama-dharmasUtra.xml | ✅ |
 | B10 | छान्दोग्य उपनिषद् (शांकरभाष्य सहित) | gretil/corpustei/sa_chAndogyopaniSad-comm.xml | ✅ |
+| B31 | सुत्तनिपात (पालि) | Sri Lanka Tripitaka Project — gretil/2_pali/1_tipit/2_sut/5_khudd/suttaniu.htm | ✅ |
+| B32 | धम्मपद (पालि) | gretil/2_pali/1_tipit/2_sut/5_khudd/dhamma1u.htm | ✅ |
+| B33 | भगवद्गीता — श्रीधर, मधुसूदन, विश्वनाथ, बलदेव की टीकाएँ | gretil/corpustei/sa_bhagavadgItA-4comm | ✅ |
+| B34 | रामानुज, गीताभाष्य | gretil/corpustei/sa_rAmAnuja-bhagavadgItAbhASya | ✅ |
 GRETIL मुखपृष्ठ: https://gretil.sub.uni-goettingen.de/gretil.html
 
 ## ख. अनुवाद (मुद्रित — अजाँचा)

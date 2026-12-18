@@ -160,3 +160,15 @@
 | P27 | नासिक गुफा अभिलेख (उषवदात) | बुनकर श्रेणियों में धन-जमा |
 | P28 | बसवण्णा के वचन, कबीर, रविदास (गुरु ग्रन्थ साहिब) | मूल पंक्तियाँ |
 | P29 | भारतीय संविधान अनुच्छेद 14–17 (भारत सरकार का आधिकारिक पाठ) | शब्दशः पाठ |
+
+## v2 में जोड़े गए मूल पाठ (18-12-2026, GRETIL से स्वयं मिलाए गए ✅)
+| ID | पाठ | मूल (IAST) | अर्थ |
+|---|---|---|---|
+| P30 | मनुस्मृति 2.172 | nābhivyāhārayed brahma svadhāninayanād ṛte / śūdreṇa hi samas tāvad yāvad vede na jāyate | (उपनयन से पहले) श्राद्ध-मन्त्र के अतिरिक्त वेद न बोले; जब तक वेद में जन्म नहीं होता, तब तक वह शूद्र के समान है |
+| P31 | महाभारत 3.177.25–30 | yadi te vṛttato rājan brāhmaṇaḥ prasamīkṣitaḥ / vyarthā jātis… · jātir atra mahāsarpa manuṣyatve mahāmate / saṃkarāt sarvavarṇānāṃ duṣparīkṣyeti me matiḥ · … tasmāc chīlaṃ pradhāneṣṭaṃ… · vṛttyā śūdrasamo hy eṣa yāvad vede na jāyate | सर्प: तो जन्म व्यर्थ? युधिष्ठिर: वर्ण-संकर से जन्म की परीक्षा कठिन है, इसलिए शील प्रधान; वेद-जन्म तक वह आचरण में शूद्र-समान |
+| P32 | महाभारत 1.123.10–39 | …na sa taṃ pratijagrāha naiṣādir iti cintayan / śiṣyaṃ dhanuṣi dharmajñas teṣām evānvavekṣayā (11) · bhavatokto na me śiṣyas tvadviśiṣṭo bhaviṣyati (27) · tvayāṅguṣṭho dakṣiṇo dīyatāṃ mama (35) · pratijñām ātmano rakṣan satye ca nirataḥ sadā (36) · hṛṣṭavadanas tathaivādīnamānasaḥ / chittvāvicārya… (37) · na tathā sa tu śīghro 'bhūt (38) · droṇaś ca satyavāg āsīn nānyo 'bhyabhavad arjunam (39) | एकलव्य-प्रसंग, पूरा |
+| P33 | सुत्तनिपात 3.9 वासेट्ठ-सुत्त (GRETIL; श्रीलंका त्रिपिटक परियोजना, BJT गाथा 653–654) | Na jaccā brāhmaṇo hoti na jaccā hoti abrāhmaṇo / Kammanā brāhmaṇo hoti kammanā hoti abrāhmaṇo · Kassako kammanā hoti sippiko hoti kammanā / Vāṇijo kammanā hoti pessiko hoti kammanā | जन्म से नहीं, कर्म से ब्राह्मण/अब्राह्मण; कर्म से किसान, शिल्पी, व्यापारी, सेवक |
+| P34 | धम्मपद 393 (GRETIL) | Na jaṭāhi na gottena jaccā hoti brāhmaṇo / Yamhi saccañca dhammo ca so sucī so'va brāhmaṇo | GRETIL पाठ में "jaccā" से पहले "na" छूटा दिखता है (प्रचलित पाठ: na jaccā)। पटकथा में प्रयुक्त नहीं |
+| P35 | गीता 4.13 — श्रीधर, मधुसूदन, विश्वनाथ, बलदेव (GRETIL sa_bhagavadgItA-4comm) · रामानुज (sa_rAmAnuja-bhagavadgItAbhASya) | श्रीधर: sattva-pradhānā brāhmaṇās… tamaḥ-pradhānāḥ śūdrās teṣāṃ traivarṇika-śuśrūṣādīni karmāṇi · रामानुज: cāturvarṇyapramukhaṃ… kṛtsnaṃ jagat sattvādiguṇavibhāgena… vibhaktaṃ mayā sṛṣṭam | टीकाकार गुणों को वर्णों का स्वभाव बताते हैं। **शंकर का 4.13-भाष्य GRETIL पर नहीं मिला (⬜)** |
+| P36 | शांकरभाष्य, छान्दोग्य 4.4.5 | ṛjavo hi brahmaṇā [sic] netare svabhāvataḥ / yasmān na satyād brāhmaṇajātidharmād agāḥ… | ब्राह्मण स्वभाव से सरल हैं; सत्य ब्राह्मण-जाति का धर्म है |
+| P37 | मनुस्मृति 7.2, 10.11 | brāhmaṃ prāptena saṃskāraṃ kṣatriyeṇa yathāvidhi / sarvasyāsya yathānyāyaṃ kartavyaṃ parirakṣaṇam · kṣatriyād viprakanyāyāṃ sūto bhavati jātitaḥ | राज्य-रक्षा क्षत्रिय का कर्तव्य; क्षत्रिय + ब्राह्मणी = सूत |
