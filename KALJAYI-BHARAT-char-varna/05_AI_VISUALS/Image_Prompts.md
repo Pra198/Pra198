@@ -202,7 +202,7 @@ Wide tracking shot. a KING, a Vedic chieftain-king about forty, strong build, tr
 **Ingredients:** KING ref
 
 ```
-Medium shot. An army commander with a bow standing at his doorway, receiving the KING with folded hands. A late Vedic mud house. Warm morning light. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
+Medium shot. An army commander with a bow standing at his doorway, with folded hands, while the KING sits before a small square earthen fire in the courtyard and a priest pours an offering into it. The courtyard of a late Vedic mud house. Warm morning light. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ```
 **VN में गति:** धीमा push-in; कोने में नाम "सेनानी"
 
@@ -210,7 +210,7 @@ Medium shot. An army commander with a bow standing at his doorway, receiving the
 **Ingredients:** KING ref
 
 ```
-Medium shot. A grey-bearded priest standing at his doorway beside a small fire altar, receiving the KING with folded hands. A late Vedic mud house. Warm morning light. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
+Medium shot. A grey-bearded priest standing at his doorway beside a small fire altar, with folded hands, while the KING sits before a small square earthen fire in the courtyard and a priest pours an offering into it. The courtyard of a late Vedic mud house. Warm morning light. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ```
 **VN में गति:** धीमा push-in; कोने में नाम "पुरोहित"
 
@@ -218,7 +218,7 @@ Medium shot. A grey-bearded priest standing at his doorway beside a small fire a
 **Ingredients:** KING ref
 
 ```
-Medium shot. A dignified chief queen standing at the doorway of her house, receiving the KING with folded hands. A late Vedic mud house. Warm morning light. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
+Medium shot. A dignified chief queen standing at the doorway of her house, with folded hands, while the KING sits before a small square earthen fire in the courtyard and a priest pours an offering into it. The courtyard of a late Vedic mud house. Warm morning light. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ```
 **VN में गति:** धीमा push-in; कोने में नाम "महिषी"
 
@@ -226,7 +226,7 @@ Medium shot. A dignified chief queen standing at the doorway of her house, recei
 **Ingredients:** KING ref
 
 ```
-Medium shot. A charioteer-bard standing beside a chariot at his doorway, receiving the KING with folded hands. A late Vedic mud house. Warm morning light. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
+Medium shot. A charioteer-bard standing beside a chariot at his doorway, with folded hands, while the KING sits before a small square earthen fire in the courtyard and a priest pours an offering into it. The courtyard of a late Vedic mud house. Warm morning light. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ```
 **VN में गति:** धीमा push-in; कोने में नाम "सूत"
 
@@ -234,7 +234,7 @@ Medium shot. A charioteer-bard standing beside a chariot at his doorway, receivi
 **Ingredients:** KING ref
 
 ```
-Medium shot. A village headman standing at his doorway with villagers behind, receiving the KING with folded hands. A late Vedic mud house. Warm morning light. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
+Medium shot. A village headman standing at his doorway with villagers behind, with folded hands, while the KING sits before a small square earthen fire in the courtyard and a priest pours an offering into it. The courtyard of a late Vedic mud house. Warm morning light. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ```
 **VN में गति:** धीमा push-in; कोने में नाम "ग्रामणी"
 
@@ -248,14 +248,14 @@ Close-up shot. A scribe's hand copying lines onto a palm leaf with a stylus by l
 **Ingredients:** YUDHI ref
 
 ```
-Medium shot. YUDHISHTHIRA, a calm Indian prince about thirty with wheat-brown skin, a short black beard, shoulder-length black hair tied with a thin plain gold band, gentle thoughtful eyes, wearing unstitched white cotton garments with a thin gold border. A deep primeval forest pool. Green-gold light through the canopy. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
+Medium shot. YUDHISHTHIRA, a calm Indian prince about thirty with wheat-brown skin, a short black beard, shoulder-length black hair tied with a thin plain gold band, gentle thoughtful eyes, wearing unstitched white cotton garments with a thin gold border. A rocky Himalayan mountain ravine at the mouth of a dark cave, tall deodar trees and cold mist. Cold grey-blue mountain light with mist. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ```
 
 ## S61 · अध्याय 9 · आचरण का उत्तर  (स्थिर चित्र)
 **Ingredients:** YUDHI ref
 
 ```
-Close-up shot. YUDHISHTHIRA, a calm Indian prince about thirty with wheat-brown skin, a short black beard, shoulder-length black hair tied with a thin plain gold band, gentle thoughtful eyes, wearing unstitched white cotton garments with a thin gold border. His face is calm and thoughtful as he answers. A dark forest pool. Soft green light. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
+Close-up shot. YUDHISHTHIRA, a calm Indian prince about thirty with wheat-brown skin, a short black beard, shoulder-length black hair tied with a thin plain gold band, gentle thoughtful eyes, wearing unstitched white cotton garments with a thin gold border. His face is calm and thoughtful as he answers. A rocky Himalayan mountain ravine at the mouth of a dark cave, tall deodar trees and cold mist. Cold grey-blue mountain light. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ```
 **VN में गति:** धीमा push-in
 
