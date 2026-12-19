@@ -7,9 +7,10 @@
 | `03_SCRIPT/Complete_Script.md` | पटकथा v6 फ़ाइनल: आपकी कहानी के 12 अध्याय, केवल 5 तथ्य-सुधार (नीचे) |
 | `08_FACT_CHECK/Final_Accuracy_Report.md` | हर कथन का मूल ग्रन्थ से मिलान |
 | `03_SCRIPT/Voiceover.md` | ElevenLabs के लिए केवल वाचन, 12 अध्याय, 1,645 शब्द |
-| `04_SCENES/Shot_List.md` | 89 शॉट, आपके "दृश्य" निर्देशों के क्रम में |
+| `04_SCENES/Shot_List.md` | 83 शॉट, आपके "दृश्य" निर्देशों के क्रम में, और अन्त में श्लोक-पट्टियों की तालिका |
+| `05_AI_VISUALS/Cards/` | 20 तैयार कार्ड + 15 श्लोक-पट्टियाँ (1920×1080 PNG) |
 | `04_SCENES/Visual_Continuity.md` | 7 पात्र-संदर्भ (सत्यकाम, जाबाला, गौतम, राजा, एकलव्य, द्रोण, युधिष्ठिर) |
-| `04_SCENES/Visual_Budget.md` | 20 वीडियो · 36 चित्र · 8 वास्तविक फ़ोटो · 25 कार्ड/मानचित्र |
+| `04_SCENES/Visual_Budget.md` | 20 वीडियो · 36 चित्र · 8 वास्तविक फ़ोटो · 19 कार्ड/मानचित्र (श्लोक अब चलते दृश्य पर पट्टी के रूप में) |
 | `05_AI_VISUALS/Image_Prompts.md` | Flow के चित्र-prompt (पात्र-चित्र + शॉट) |
 | `05_AI_VISUALS/Video_Prompts.md` | Flow के 20 वीडियो-prompt, सभी मौन |
 | `05_AI_VISUALS/Graphics_and_Real_Assets.md` | Canva कार्ड, मानचित्र और वास्तविक फ़ोटो की सूची |

@@ -43,78 +43,78 @@ Close-up shot, slow orbit around the fire. A square earthen fire altar; a priest
 Medium shot, slow push-in. A teacher seated under a tree recites, and a row of young pupils REPEAT after him, each moving the head slightly with the rhythm; no books, no writing anywhere. The pupils' lips MOVE in unison. A forest hermitage. Early morning light. Sound: a rhythmic group recitation without clear words, birds. No speech, no voice, no narration, no words at all in this shot; only ambient sound, no background music. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ```
 
-## S27 · अध्याय 4 · खेत
+## S24 · अध्याय 4 · खेत
 ```
 Low-angle close-up shot, slow-motion tracking beside the plough. A wooden plough pulled by two oxen CUTS through dark wet soil; a farmer's bare feet follow in the furrow. Clods of earth TURN OVER. A wide field at sunrise. Low golden sunlight. Sound: ox breath, soil cracking, birds. No speech, no voice, no narration, no words at all in this shot; only ambient sound, no background music. Epic historical feature-film look, early historic India around 200 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, warm terracotta, sandstone and muted indigo palette. No subtitles, no on-screen text. Strictly avoid: modern clothing, stitched shirts, plastic, glass windows, electric light, modern buildings, any written text or letters.
 ```
 
-## S29 · अध्याय 4 · व्यापार
+## S26 · अध्याय 4 · व्यापार
 ```
 Medium shot, slow dolly through the market. Traders weigh grain on a hanging balance; a woman merchant COUNTS bundles of cloth. Buyers MOVE between stalls. A busy early-historic market street of timber-and-brick shops with tiled roofs. Bright late-morning light. Sound: market chatter, the clink of weights. No speech, no voice, no narration, no words at all in this shot; only ambient sound, no background music. Epic historical feature-film look, early historic India around 200 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, warm terracotta, sandstone and muted indigo palette. No subtitles, no on-screen text. Strictly avoid: modern clothing, stitched shirts, plastic, glass windows, electric light, modern buildings, any written text or letters.
 ```
 
-## S30 · अध्याय 4 · शिल्प
+## S27 · अध्याय 4 · शिल्प
 ```
 Close-up shot, static camera. A potter's hands SHAPE wet clay rising on a spinning wheel. The pot GROWS taller. A potter's open workshop. Warm side light. Sound: the hum of the wheel, wet clay. No speech, no voice, no narration, no words at all in this shot; only ambient sound, no background music. Epic historical feature-film look, early historic India around 200 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, warm terracotta, sandstone and muted indigo palette. No subtitles, no on-screen text. Strictly avoid: modern clothing, stitched shirts, plastic, glass windows, electric light, modern buildings, any written text or letters.
 ```
 
-## S33 · अध्याय 5 · समिधा
-**Ingredients:** SATYA ref + S33 का आरम्भिक फ़्रेम
+## S29 · अध्याय 5 · समिधा
+**Ingredients:** SATYA ref + S29 का आरम्भिक फ़्रेम
 
 ```
 Medium shot, slow tracking alongside. SATYAKAMA, a thin twelve-year-old Indian boy with warm wheat-brown skin, short uncombed black hair, large earnest dark eyes, wearing only a plain undyed coarse cotton waist-cloth wrapped around his hips, bare chest, bare feet. SATYAKAMA WALKS out of the forest carrying a bundle of dry sticks for the sacred fire on his shoulder, and LAYS it down near the fire altar. A forest hermitage courtyard with a small square earthen fire altar and thatched huts behind. Soft morning light. Sound: dry sticks, footsteps, birds. No speech, no voice, no narration, no words at all in this shot; only ambient sound, no background music. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ```
 
-## S34 · अध्याय 5 · उपनयन
-**Ingredients:** GAUTAMA ref, SATYA ref + S34 का आरम्भिक फ़्रेम
+## S30 · अध्याय 5 · उपनयन
+**Ingredients:** GAUTAMA ref, SATYA ref + S30 का आरम्भिक फ़्रेम
 
 ```
 Medium close-up shot, slow push-in. GAUTAMA, the teacher, a lean Indian sage about sixty with a long grey beard, grey hair tied in a topknot, calm deep-set eyes, wearing an unstitched off-white cotton lower cloth and a plain cotton shawl over one shoulder, a thin sacred thread across his chest. SATYAKAMA, a thin twelve-year-old Indian boy with warm wheat-brown skin, short uncombed black hair, large earnest dark eyes, wearing only a plain undyed coarse cotton waist-cloth wrapped around his hips, bare chest, bare feet. GAUTAMA PLACES a thin cotton sacred thread over the left shoulder of SATYAKAMA, who JOINS his palms. A forest hermitage courtyard with a small square earthen fire altar and thatched huts behind. A small fire burns in the altar. Warm sunrise light and firelight. Sound: crackling fire, a soft murmur. No speech, no voice, no narration, no words at all in this shot; only ambient sound, no background music. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ```
 
-## S38 · अध्याय 6 · रेशम-बुनकर
+## S34 · अध्याय 6 · रेशम-बुनकर
 ```
 Close-up shot, slow lateral dolly along the looms. Rows of wooden handlooms; skilled hands THROW shuttles and silk threads in deep red and indigo SHIMMER. The cloth GROWS line by line. A Gupta-period weavers' workshop with sandstone walls. Warm sunlight through a doorway. Sound: the rhythmic clack of looms. No speech, no voice, no narration, no words at all in this shot; only ambient sound, no background music. Epic historical feature-film look, Gupta-period central India around 450 CE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, warm sandstone, indigo and madder-red palette. No subtitles, no on-screen text. Strictly avoid: modern clothing, plastic, electric light, modern buildings, any written text or letters.
 ```
 
-## S40 · अध्याय 6 · धातु-कर्म (कर्मार)
+## S36 · अध्याय 6 · धातु-कर्म (कर्मार)
 ```
 Close-up shot, slow push-in. A smith's hammer STRIKES glowing metal on a stone anvil. Sparks FLY; bellows PUMP the charcoal fire. A dark smithy. Orange forge light. Sound: hammer strikes, hissing bellows. No speech, no voice, no narration, no words at all in this shot; only ambient sound, no background music. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ```
 
-## S41 · अध्याय 6 · रथ-निर्माण (रथकार)
+## S37 · अध्याय 6 · रथ-निर्माण (रथकार)
 ```
 Medium shot, slow orbit. A chariot-maker FITS wooden spokes into a large wheel hub with a mallet. The wheel TURNS slowly as he tests it. A carpenter's open workshop with wood shavings. Warm afternoon light. Sound: mallet knocks, wood creaking. No speech, no voice, no narration, no words at all in this shot; only ambient sound, no background music. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ```
 
-## S42 · अध्याय 6 · बाजार
+## S38 · अध्याय 6 · बाजार
 ```
 Wide shot, slow crane down. A busy Gupta-period market with silk, grain and metal goods. Buyers and sellers MOVE through the street. Sandstone town street. Bright daylight. Sound: market sounds. No speech, no voice, no narration, no words at all in this shot; only ambient sound, no background music. Epic historical feature-film look, Gupta-period central India around 450 CE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, warm sandstone, indigo and madder-red palette. No subtitles, no on-screen text. Strictly avoid: modern clothing, plastic, electric light, modern buildings, any written text or letters.
 ```
 
-## S46 · अध्याय 7 · राजा की प्रतीकात्मक यात्रा
-**Ingredients:** KING ref + S46 का आरम्भिक फ़्रेम
+## S42 · अध्याय 7 · राजा की प्रतीकात्मक यात्रा
+**Ingredients:** KING ref + S42 का आरम्भिक फ़्रेम
 
 ```
 Wide tracking shot, camera follows from behind. a KING, a Vedic chieftain-king about forty, strong build, trimmed black beard, shoulder-length black hair under a thin plain gold band, wearing unstitched white cotton garments with a deep red border, barefoot. The KING WALKS through a village lane followed by a priest carrying a wooden ladle and a small clay pot of grain offering, and STOPS at the doorway of a house. A late Vedic village of mud houses. Morning light. Sound: footsteps, village sounds. No speech, no voice, no narration, no words at all in this shot; only ambient sound, no background music. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ```
 
-## S60 · अध्याय 9 · युधिष्ठिर और सर्प
-**Ingredients:** YUDHI ref + S60 का आरम्भिक फ़्रेम
+## S54 · अध्याय 9 · युधिष्ठिर और सर्प
+**Ingredients:** YUDHI ref + S54 का आरम्भिक फ़्रेम
 
 ```
 Medium shot, slow push-in. YUDHISHTHIRA, a calm Indian prince about thirty with wheat-brown skin, a short black beard, shoulder-length black hair tied with a thin plain gold band, gentle thoughtful eyes, wearing unstitched white cotton garments with a thin gold border. YUDHISHTHIRA stands on the rocks and SPEAKS calmly toward an enormous python with yellowish spotted skin coiled at the cave mouth; a huge, motionless warrior is held in its coils, softly out of focus in the background. A rocky Himalayan mountain ravine at the mouth of a dark cave, tall deodar trees and cold mist. Cold grey-blue mountain light with mist. Sound: wind in the ravine, a low slow hiss. No speech, no voice, no narration, no words at all in this shot; only ambient sound, no background music. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ```
 
-## S62 · अध्याय 9 · एकलव्य द्रोण के पास
-**Ingredients:** EKA ref, DRONA ref + S62 का आरम्भिक फ़्रेम
+## S56 · अध्याय 9 · एकलव्य द्रोण के पास
+**Ingredients:** EKA ref, DRONA ref + S56 का आरम्भिक फ़्रेम
 
 ```
 Wide shot, slow dolly in from behind the youth. EKALAVYA, a lean sixteen-year-old forest youth with dark brown skin smeared with dried grey mud, long matted black hair, intense dark eyes, wearing a black deerskin over a rough bark-fibre waist-cloth, a bamboo bow and a quiver of reed arrows on his back, barefoot. DRONA, a stern Indian teacher of archery about fifty-five with a grey-streaked black beard, hair in a topknot, a muscular frame, wearing an unstitched white cotton lower cloth and a white shawl, a sacred thread across his chest. EKALAVYA WALKS OUT of the forest edge TOWARD DRONA and BOWS low, touching the ground; young princes practise archery in the background. An open archery ground at the edge of a sal forest. Harsh midday light. Sound: arrows thudding into straw targets, wind. No speech, no voice, no narration, no words at all in this shot; only ambient sound, no background music. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
 ```
 
-## S63 · अध्याय 9 · द्रोण का मुड़ना
-**Ingredients:** EKA ref, DRONA ref + S63 का आरम्भिक फ़्रेम
+## S57 · अध्याय 9 · द्रोण का मुड़ना
+**Ingredients:** EKA ref, DRONA ref + S57 का आरम्भिक फ़्रेम
 
 ```
 Medium two-shot shot, slow push-in toward Drona's face. EKALAVYA, a lean sixteen-year-old forest youth with dark brown skin smeared with dried grey mud, long matted black hair, intense dark eyes, wearing a black deerskin over a rough bark-fibre waist-cloth, a bamboo bow and a quiver of reed arrows on his back, barefoot. DRONA, a stern Indian teacher of archery about fifty-five with a grey-streaked black beard, hair in a topknot, a muscular frame, wearing an unstitched white cotton lower cloth and a white shawl, a sacred thread across his chest. DRONA LOOKS DOWN at the bowed EKALAVYA for a long moment, glances toward the princes, then slowly TURNS AWAY. The archery ground. Harsh light; Drona's face half in shadow. Sound: a single arrow thud, then silence. No speech, no voice, no narration, no words at all in this shot; only ambient sound, no background music. Epic historical feature-film look, late Vedic north India around 800 BCE, photorealistic, anamorphic widescreen, shallow depth of field, subtle film grain, earthy ochre, smoke-grey and soft dawn-gold palette. No subtitles, no on-screen text. Strictly avoid: stone temples, idols, stitched shirts or blouses, saffron robes, paper books or palm-leaf manuscripts, coins, plastic, glass, metal zips, electric light, modern buildings, any written text or letters.
